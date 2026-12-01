@@ -1,0 +1,20 @@
+# Dependencias (se reinstalan con npm install)
+node_modules/
+
+# Variables locales: pueden contener credenciales (usar .env.example como plantilla)
+.env
+
+# Resultados de ejecución de Playwright
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Archivos temporales de Office (Excel abierto)
+~$*.xlsx
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
